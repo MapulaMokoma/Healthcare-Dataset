@@ -2,10 +2,11 @@
 Data cleaning and Exploratory Data Analysis (EDA) of a synthetic hospital dataset, using Python in a Jupyter notebook. The project follows the CRISP-DM lifecycle.
 
 ## Business Questions
-1. Which medical conditions have the highest average billing?
-2. Does admission type (Elective, Urgent, Emergency) affect length of stay?
-3. Do insurance providers differ in average billing?
-4. Can patient details predict test results?
+1. **Demand:** Who is being admitted, and how (age, gender, admission type)?
+2. **Burden:** Which conditions uses the most bed-days and billings?
+3. **Capacity:** Does the admission type affect the length of stay?
+4. **Cost:** Do insurers differ in billing for the same condition?
+5. **Trends:** How are admissions changing over times?
 
 ## Data 
 - **Source:** Synthetic healthcare dataset from Kaggle (55,500 records, 15 columns). All names are computer-generated.
