@@ -3,7 +3,7 @@ Data cleaning and Exploratory Data Analysis (EDA) of a synthetic hospital datase
 
 ## Business Questions
 1. **Demand:** Who is being admitted, and how (age, gender, admission type)?
-2. **Burden:** Which conditions use the most bed-days and billings?
+2. **Burden:** Which conditions use the most bed-days and billing?
 3. **Capacity:** Does the admission type affect the length of stay?
 4. **Cost:** Do insurers differ in billing for the same condition?
 5. **Trends:** How are admissions changing over time?
@@ -24,7 +24,7 @@ Python (pandas, NumPy, Matplotlib, seaborn), Jupyter Notebook, VS Code.
 - Rounded billing to 2 decimal places and tidied hospital names.
 - Found and removed 4,956 repeat admissions that matched on every field except age. A standard duplicate check missed these.
 - Excluded high-cardinality columns (Hospital, Doctor) from analysis.
-- **Final dataset: 49,904 rows** (from 55,500)
+- **Final dataset: 49,904 rows** (from 55,500).
 
 ## Key findings
 1. **Demand:** Admissions are evenly split by gender and admission type. No age group stands out once group size is considered.
