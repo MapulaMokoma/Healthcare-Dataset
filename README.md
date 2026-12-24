@@ -3,7 +3,7 @@ Data cleaning and Exploratory Data Analysis (EDA) of a synthetic hospital datase
 
 ## Business Questions
 1. **Demand:** Who is being admitted, and how (age, gender, admission type)?
-2. **Burden:** Which condition use the most bed-days and billings?
+2. **Burden:** Which conditions use the most bed-days and billings?
 3. **Capacity:** Does the admission type affect the length of stay?
 4. **Cost:** Do insurers differ in billing for the same condition?
 5. **Trends:** How are admissions changing over time?
@@ -41,7 +41,7 @@ The data is synthetic, and the even spread of results reflects this. The finding
 ## Files
 |Files | Description |
 |---|---|
-|`Healthcare Dataset Analysis.ipynb`| Full notebook: cleaning, EDA, charts and findigs|
+|`Healthcare Dataset Analysis.ipynb`| Full notebook: cleaning, EDA, charts and findings|
 |`healthcare_dataset_cleaned.csv`| Cleaned dataset without personal identifiers |
 |`q1_demand.png` to `q5_trends.png`| Charts for each business question|
 
