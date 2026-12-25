@@ -38,8 +38,8 @@ Python (pandas, NumPy, Matplotlib, seaborn), Jupyter Notebook, VS Code.
 ## Limitations
 The data is synthetic, and the even spread of results reflects this. The findings should not be used for real hospital decisions. The clean dataset covers adults aged 18 to 85.
 
-## Recommendations:
-1. **Check for hidden repeat admissions before reporting.** Here, 49,956 near-identical records would have inflated admissions by about 10%.
+## Recommendations.
+1. **Check for hidden repeat admissions before reporting.** Here, 4,956 near-identical records would have inflated admissions by about 10%.
 2. **Give each admission a unique ID,** so repeat entries can be caught when they are recorded.
 3. **Repeat the analysis on real hospital data** before making any decisions about resources.
 
